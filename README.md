@@ -1,6 +1,7 @@
 # Soft-Clipping
 Un plugin audio de tip Soft Clipping construit folosind framework-ul JUCE 7. Acest instrument este conceput pentru a adăuga saturație armonică și controlul dinamicii semnalului audio prin aplicarea unei curbe de limitare rotunjite.
-🚀 Caracteristici
+
+ Caracteristici
 
     Algoritm de Saturație Soft: Utilizează o funcție trigonometrică pentru a aproxima distorsiunea analogică.
 
@@ -12,11 +13,11 @@ Un plugin audio de tip Soft Clipping construit folosind framework-ul JUCE 7. Ace
 
     Sincronizare UI-Processor: Implementare eficientă prin Timer și UIUpdateFlag pentru a menține interfața grafică sincronizată cu procesarea de fundal.
 
-🛠️ Detalii Tehnice
+ Detalii Tehnice
 Algoritmul de Procesare
 
-Plugin-ul procesează fiecare eșantion audio folosind formula de clipping bazată pe arc-tangentă:
-y=π2​⋅arctan(x⋅drive)
+Plugin-ul procesează fiecare eșantion audio folosind formula de clipping bazată pe arctangentă:
+y= 2/π​⋅arctan(x⋅drive)
 
 Unde:
 
